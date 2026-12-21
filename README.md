@@ -16,11 +16,10 @@
 
 | 프로젝트 | 내용 | 기술 |
 | :--- | :--- | :--- |
-| [**Argos**](https://github.com/snowflake-rider/argos-public) | 두 라이더가 서로의 위치와 뒤에서 오는 차를 함께 보는 자전거 IoT 시스템. Pi 센서 스트림, iPhone 앱, Mac 수집·맵매칭, STM32 디스플레이, ESP32 레이더 | C · Swift · Python · NATS · PostgreSQL · OSRM |
+| [**Argos**](https://github.com/snowflake-rider/Argos) | 두 라이더가 서로의 위치와 뒤에서 오는 차를 함께 보는 자전거 IoT 시스템. Pi 센서 스트림, iPhone 앱, Mac 수집·맵매칭, STM32 디스플레이, ESP32 레이더 | C · Swift · Python · NATS · PostgreSQL · OSRM |
+| [**Pathfinder**](https://github.com/snowflake-rider/Pathfinder) | BEV-CAM 프레임으로 경로를 찾는 횡단보도 내비게이션. 여섯 장비가 분담 — Pi 내비게이션, AI-G 사람 감지(YOLOv8s), D3-G 바닥 영역, 보행 신호 색·남은 초 판독, 서버 기록·뷰어 | Python · C · C++ · TypeScript (Bun) · OpenCV · NATS JetStream · TimescaleDB |
 | [**NOSTOS**](https://github.com/snowflake-rider/nostos) | 세 명의 라이더가 하나의 상태를 공유하는 그룹 라이딩 시스템. STM32F411RE 로컬 판단과 ESP32-S3 Bluetooth Mesh | C · FreeRTOS · BLE Mesh |
 | [**ODIA**](https://github.com/snowflake-rider/detect_object_plus) | 한국어 음성·텍스트로 탐지 대상을 바꾸는 macOS 로컬 객체 탐지 앱 | Python · YOLO-World · Whisper · PySide6 |
-| [**Meeting Relay**](https://github.com/snowflake-rider/meeting-relay) | Whale ON·Google Meet 강의 영상을 확대·스크린샷·녹화할 수 있게 중계 | JavaScript · WebRTC · PowerShell |
-| [**coding_test**](https://github.com/snowflake-rider/coding_test) | 프로그래머스 코딩 테스트 풀이 | Python · C |
 
 ## 기술
 

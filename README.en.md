@@ -16,11 +16,10 @@ pipelines, object detection and apps.
 
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
-| [**Argos**](https://github.com/snowflake-rider/argos-public) | A bicycle IoT system that lets two riders see each other's position and the cars coming up behind them. Pi sensor stream, iPhone app, Mac ingest and map matching, STM32 display, ESP32 radar | C · Swift · Python · NATS · PostgreSQL · OSRM |
+| [**Argos**](https://github.com/snowflake-rider/Argos) | A bicycle IoT system that lets two riders see each other's position and the cars coming up behind them. Pi sensor stream, iPhone app, Mac ingest and map matching, STM32 display, ESP32 radar | C · Swift · Python · NATS · PostgreSQL · OSRM |
+| [**Pathfinder**](https://github.com/snowflake-rider/Pathfinder) | Crosswalk navigation that finds a route from BEV-CAM frames. Six machines share the work: Pi navigation, AI-G person detection (YOLOv8s), D3-G floor regions, pedestrian-signal color and countdown reading, and a server that records and serves the viewer | Python · C · C++ · TypeScript (Bun) · OpenCV · NATS JetStream · TimescaleDB |
 | [**NOSTOS**](https://github.com/snowflake-rider/nostos) | A group-riding system where three riders share one state. Local decisions on STM32F411RE with ESP32-S3 Bluetooth Mesh | C · FreeRTOS · BLE Mesh |
 | [**ODIA**](https://github.com/snowflake-rider/detect_object_plus) | A local macOS object-detection app whose targets change with Korean voice and text | Python · YOLO-World · Whisper · PySide6 |
-| [**Meeting Relay**](https://github.com/snowflake-rider/meeting-relay) | Relays Whale ON and Google Meet lecture video so you can zoom, take screenshots and record | JavaScript · WebRTC · PowerShell |
-| [**coding_test**](https://github.com/snowflake-rider/coding_test) | Solutions to Programmers coding-test problems | Python · C |
 
 ## Skills
 
