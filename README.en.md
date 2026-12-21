@@ -16,10 +16,11 @@ pipelines, object detection and apps.
 
 | Project | What it is | Built with |
 | :--- | :--- | :--- |
-| [**Argos**](https://github.com/snowflake-rider/Argos) | A bicycle IoT system that lets two riders see each other's position and the cars coming up behind them. Pi sensor stream, iPhone app, Mac ingest and map matching, STM32 display, ESP32 radar | C · Swift · Python · NATS · PostgreSQL · OSRM |
-| [**Pathfinder**](https://github.com/snowflake-rider/Pathfinder) | Crosswalk navigation that finds a route from BEV-CAM frames. Six machines share the work: Pi navigation, AI-G person detection (YOLOv8s), D3-G floor regions, pedestrian-signal color and countdown reading, and a server that records and serves the viewer | Python · C · C++ · TypeScript (Bun) · OpenCV · NATS JetStream · TimescaleDB |
+| [**Argos**](https://github.com/snowflake-rider/argos-public) | A bicycle IoT system that lets two riders see each other's position and the cars coming up behind them. Pi sensor stream, iPhone app, Mac ingest and map matching, STM32 display, ESP32 radar | C · Swift · Python · NATS · PostgreSQL · OSRM |
 | [**NOSTOS**](https://github.com/snowflake-rider/nostos) | A group-riding system where three riders share one state. Local decisions on STM32F411RE with ESP32-S3 Bluetooth Mesh | C · FreeRTOS · BLE Mesh |
 | [**ODIA**](https://github.com/snowflake-rider/detect_object_plus) | A local macOS object-detection app whose targets change with Korean voice and text | Python · YOLO-World · Whisper · PySide6 |
+| [**Meeting Relay**](https://github.com/snowflake-rider/meeting-relay) | Relays Whale ON and Google Meet lecture video so you can zoom, take screenshots and record | JavaScript · WebRTC · PowerShell |
+| [**coding_test**](https://github.com/snowflake-rider/coding_test) | Solutions to Programmers coding-test problems | Python · C |
 
 ## Skills
 
@@ -54,11 +55,8 @@ pipelines, object detection and apps.
 ![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
 ![NATS](https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![TimescaleDB](https://img.shields.io/badge/TimescaleDB-FDB515?style=flat-square&logo=timescale&logoColor=black)
-![Protocol Buffers](https://img.shields.io/badge/Protocol%20Buffers-4285F4?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
